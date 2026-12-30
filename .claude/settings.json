@@ -5,9 +5,52 @@
         "source": "github",
         "repo": "gamedev-skills/awesome-gamedev-agent-skills"
       }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "pixelfx": {
+      "source": {
+        "source": "github",
+        "repo": "patch-gg/pixelfx"
+      }
+    },
+    "sfx-skill": {
+      "source": {
+        "source": "github",
+        "repo": "owoevan-dev/sfx-skill"
+      }
+    },
+    "godot-prompter-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "jame581/GodotPrompter"
+      }
+    },
+    "mergestorm": {
+      "source": {
+        "source": "github",
+        "repo": "marginsystems/threejs-game-rendering"
+      }
+    },
+    "blender-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "EL4CTEO/blender-skills"
+      }
     }
   },
   "enabledPlugins": {
-    "gamedev@awesome-gamedev-agent-skills": true
+    "gamedev@awesome-gamedev-agent-skills": true,
+    "clangd-lsp@claude-plugins-official": true,
+    "pixelfx@pixelfx": true,
+    "sfx-skill@sfx-skill": true,
+    "unreal-engine-skills-for-claude-code@claude-plugins-official": true,
+    "godot-prompter@godot-prompter-marketplace": true,
+    "threejs-skills@mergestorm": true,
+    "blender-agent-skills@blender-agent-skills": true
   }
 }
